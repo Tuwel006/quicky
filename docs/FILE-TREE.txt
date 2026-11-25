@@ -1,0 +1,20 @@
+universal-ai-overlay/
+├── src/                         # Svelte UI and typed frontend bridge
+│   ├── App.svelte               # Toolbar, provider/session menus, selection workbench
+│   ├── app.css                  # Compact translucent visual system
+│   ├── lib.ts                   # Types and Tauri invoke wrappers
+│   └── main.ts
+├── src-tauri/
+│   ├── src/
+│   │   ├── lib.rs               # Tauri commands, SQLite, provider discovery
+│   │   └── main.rs
+│   ├── capabilities/default.json
+│   ├── Cargo.toml
+│   └── tauri.conf.json
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── INTEGRATIONS.md
+│   └── ROADMAP.md
+├── package.json
+├── vite.config.ts
+└── README.md
